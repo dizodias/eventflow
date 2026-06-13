@@ -1,0 +1,95 @@
+.profile-page {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  max-width: 720px;
+}
+
+.profile-page__avatar-card {
+  padding: 1.75rem;
+}
+
+.profile-page__avatar-section {
+  display: flex;
+  align-items: center;
+  gap: 1.25rem;
+}
+
+.profile-page__avatar {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 6rem;
+  height: 6rem;
+  border-radius: 50%;
+  overflow: hidden;
+  flex-shrink: 0;
+  background: var(--glass-badge-bg);
+  border: 2px solid var(--glass-border-strong);
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: var(--color-accent);
+}
+
+.profile-page__avatar img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.profile-page__avatar-info {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+  min-width: 0;
+}
+
+.profile-page__avatar-info h2 {
+  font-size: 1.25rem;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+}
+
+.profile-page__avatar-info p {
+  font-size: 0.875rem;
+  color: var(--color-text-secondary);
+}
+
+.profile-page__avatar-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-top: 1.25rem;
+  padding-top: 1.25rem;
+  border-top: 1px solid var(--glass-border);
+}
+
+.profile-page__file-input {
+  display: none;
+}
+
+.profile-page__section {
+  max-width: none;
+}
+
+.profile-page__section-title {
+  margin-bottom: 1.25rem;
+  font-size: 1rem;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+}
+
+@media (max-width: 640px) {
+  .profile-page__avatar-section {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .profile-page__avatar-info {
+    align-items: center;
+  }
+
+  .profile-page__avatar-actions {
+    justify-content: center;
+  }
+}

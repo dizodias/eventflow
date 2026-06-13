@@ -1,0 +1,51 @@
+.participants-table {
+  overflow: hidden;
+}
+
+.participants-table__header,
+.participants-table__row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+  padding: 0.875rem 1.25rem;
+  align-items: center;
+}
+
+.participants-table__header {
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--color-text-muted);
+  border-bottom: 1px solid var(--glass-border);
+}
+
+.participants-table__row {
+  border-bottom: 1px solid var(--glass-border);
+  transition: background var(--transition-fast);
+}
+
+.participants-table__row:last-child {
+  border-bottom: none;
+}
+
+.participants-table__row:hover {
+  background: var(--glass-list-hover);
+}
+
+.participants-table__email {
+  color: var(--color-text-secondary);
+  font-size: 0.875rem;
+}
+
+@media (max-width: 768px) {
+  .participants-table__header,
+  .participants-table__row {
+    grid-template-columns: 1fr;
+    gap: 0.25rem;
+  }
+
+  .participants-table__header span:last-child {
+    display: none;
+  }
+}

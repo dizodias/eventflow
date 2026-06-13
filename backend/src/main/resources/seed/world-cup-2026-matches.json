@@ -1,0 +1,938 @@
+[
+  {
+    "matchNumber": 1,
+    "name": "Group A - Mexico vs South Africa",
+    "description": "Group A matchday 1 at the 2026 FIFA World Cup.",
+    "eventDate": "2026-06-11",
+    "location": "Mexico City Stadium, Mexico City",
+    "capacity": 87523,
+    "eventTime": "13:00"
+  },
+  {
+    "matchNumber": 2,
+    "name": "Group A - South Korea vs Czechia",
+    "description": "Group A matchday 1 at the 2026 FIFA World Cup.",
+    "eventDate": "2026-06-11",
+    "location": "Estadio Guadalajara, Zapopan",
+    "capacity": 48200,
+    "eventTime": "20:00"
+  },
+  {
+    "matchNumber": 3,
+    "name": "Group B - Canada vs Bosnia and Herzegovina",
+    "description": "Group B matchday 1 at the 2026 FIFA World Cup.",
+    "eventDate": "2026-06-12",
+    "location": "Toronto Stadium, Toronto",
+    "capacity": 45736,
+    "eventTime": "15:00"
+  },
+  {
+    "matchNumber": 4,
+    "name": "Group D - United States vs Paraguay",
+    "description": "Group D matchday 1 at the 2026 FIFA World Cup.",
+    "eventDate": "2026-06-12",
+    "location": "Los Angeles Stadium, Los Angeles",
+    "capacity": 70240,
+    "eventTime": "18:00"
+  },
+  {
+    "matchNumber": 5,
+    "name": "Group B - Qatar vs Switzerland",
+    "description": "Group B matchday 1 at the 2026 FIFA World Cup.",
+    "eventDate": "2026-06-13",
+    "location": "San Francisco Bay Area Stadium, Santa Clara",
+    "capacity": 68500,
+    "eventTime": "12:00"
+  },
+  {
+    "matchNumber": 6,
+    "name": "Group C - Brazil vs Morocco",
+    "description": "Group C matchday 1 at the 2026 FIFA World Cup.",
+    "eventDate": "2026-06-13",
+    "location": "MetLife Stadium, East Rutherford",
+    "capacity": 82500,
+    "eventTime": "18:00"
+  },
+  {
+    "matchNumber": 7,
+    "name": "Group C - Haiti vs Scotland",
+    "description": "Group C matchday 1 at the 2026 FIFA World Cup.",
+    "eventDate": "2026-06-13",
+    "location": "Boston Stadium, Foxborough",
+    "capacity": 65878,
+    "eventTime": "21:00"
+  },
+  {
+    "matchNumber": 8,
+    "name": "Group D - Australia vs Turkiye",
+    "description": "Group D matchday 1 at the 2026 FIFA World Cup.",
+    "eventDate": "2026-06-13",
+    "location": "BC Place, Vancouver",
+    "capacity": 54500,
+    "eventTime": "21:00"
+  },
+  {
+    "matchNumber": 9,
+    "name": "Group E - Germany vs Curacao",
+    "description": "Group E matchday 1 at the 2026 FIFA World Cup.",
+    "eventDate": "2026-06-14",
+    "location": "Houston Stadium, Houston",
+    "capacity": 72220,
+    "eventTime": "12:00"
+  },
+  {
+    "matchNumber": 10,
+    "name": "Group F - Netherlands vs Japan",
+    "description": "Group F matchday 1 at the 2026 FIFA World Cup.",
+    "eventDate": "2026-06-14",
+    "location": "Dallas Stadium, Arlington",
+    "capacity": 80000,
+    "eventTime": "15:00"
+  },
+  {
+    "matchNumber": 11,
+    "name": "Group E - Ivory Coast vs Ecuador",
+    "description": "Group E matchday 1 at the 2026 FIFA World Cup.",
+    "eventDate": "2026-06-14",
+    "location": "Philadelphia Stadium, Philadelphia",
+    "capacity": 69796,
+    "eventTime": "19:00"
+  },
+  {
+    "matchNumber": 12,
+    "name": "Group F - Sweden vs Tunisia",
+    "description": "Group F matchday 1 at the 2026 FIFA World Cup.",
+    "eventDate": "2026-06-14",
+    "location": "Estadio Monterrey, Guadalupe",
+    "capacity": 53460,
+    "eventTime": "20:00"
+  },
+  {
+    "matchNumber": 13,
+    "name": "Group H - Spain vs Cape Verde",
+    "description": "Group H matchday 1 at the 2026 FIFA World Cup.",
+    "eventDate": "2026-06-15",
+    "location": "Atlanta Stadium, Atlanta",
+    "capacity": 71000,
+    "eventTime": "12:00"
+  },
+  {
+    "matchNumber": 14,
+    "name": "Group G - Belgium vs Egypt",
+    "description": "Group G matchday 1 at the 2026 FIFA World Cup.",
+    "eventDate": "2026-06-15",
+    "location": "BC Place, Vancouver",
+    "capacity": 54500,
+    "eventTime": "12:00"
+  },
+  {
+    "matchNumber": 15,
+    "name": "Group H - Saudi Arabia vs Uruguay",
+    "description": "Group H matchday 1 at the 2026 FIFA World Cup.",
+    "eventDate": "2026-06-15",
+    "location": "Miami Stadium, Miami Gardens",
+    "capacity": 64767,
+    "eventTime": "18:00"
+  },
+  {
+    "matchNumber": 16,
+    "name": "Group G - Iran vs New Zealand",
+    "description": "Group G matchday 1 at the 2026 FIFA World Cup.",
+    "eventDate": "2026-06-15",
+    "location": "Los Angeles Stadium, Los Angeles",
+    "capacity": 70240,
+    "eventTime": "18:00"
+  },
+  {
+    "matchNumber": 17,
+    "name": "Group I - France vs Senegal",
+    "description": "Group I matchday 1 at the 2026 FIFA World Cup.",
+    "eventDate": "2026-06-16",
+    "location": "MetLife Stadium, East Rutherford",
+    "capacity": 82500,
+    "eventTime": "15:00"
+  },
+  {
+    "matchNumber": 18,
+    "name": "Group I - Iraq vs Norway",
+    "description": "Group I matchday 1 at the 2026 FIFA World Cup.",
+    "eventDate": "2026-06-16",
+    "location": "Boston Stadium, Foxborough",
+    "capacity": 65878,
+    "eventTime": "18:00"
+  },
+  {
+    "matchNumber": 19,
+    "name": "Group J - Argentina vs Algeria",
+    "description": "Group J matchday 1 at the 2026 FIFA World Cup.",
+    "eventDate": "2026-06-16",
+    "location": "Kansas City Stadium, Kansas City",
+    "capacity": 76416,
+    "eventTime": "20:00"
+  },
+  {
+    "matchNumber": 20,
+    "name": "Group J - Austria vs Jordan",
+    "description": "Group J matchday 1 at the 2026 FIFA World Cup.",
+    "eventDate": "2026-06-16",
+    "location": "San Francisco Bay Area Stadium, Santa Clara",
+    "capacity": 68500,
+    "eventTime": "21:00"
+  },
+  {
+    "matchNumber": 21,
+    "name": "Group K - Portugal vs DR Congo",
+    "description": "Group K matchday 1 at the 2026 FIFA World Cup.",
+    "eventDate": "2026-06-17",
+    "location": "Houston Stadium, Houston",
+    "capacity": 72220,
+    "eventTime": "12:00"
+  },
+  {
+    "matchNumber": 22,
+    "name": "Group L - England vs Croatia",
+    "description": "Group L matchday 1 at the 2026 FIFA World Cup.",
+    "eventDate": "2026-06-17",
+    "location": "Dallas Stadium, Arlington",
+    "capacity": 80000,
+    "eventTime": "15:00"
+  },
+  {
+    "matchNumber": 23,
+    "name": "Group L - Ghana vs Panama",
+    "description": "Group L matchday 1 at the 2026 FIFA World Cup.",
+    "eventDate": "2026-06-17",
+    "location": "Toronto Stadium, Toronto",
+    "capacity": 45736,
+    "eventTime": "19:00"
+  },
+  {
+    "matchNumber": 24,
+    "name": "Group K - Uzbekistan vs Colombia",
+    "description": "Group K matchday 1 at the 2026 FIFA World Cup.",
+    "eventDate": "2026-06-17",
+    "location": "Mexico City Stadium, Mexico City",
+    "capacity": 87523,
+    "eventTime": "20:00"
+  },
+  {
+    "matchNumber": 25,
+    "name": "Group A - Czechia vs South Africa",
+    "description": "Group A matchday 2 at the 2026 FIFA World Cup.",
+    "eventDate": "2026-06-18",
+    "location": "Atlanta Stadium, Atlanta",
+    "capacity": 71000,
+    "eventTime": "12:00"
+  },
+  {
+    "matchNumber": 26,
+    "name": "Group B - Switzerland vs Bosnia and Herzegovina",
+    "description": "Group B matchday 2 at the 2026 FIFA World Cup.",
+    "eventDate": "2026-06-18",
+    "location": "Los Angeles Stadium, Los Angeles",
+    "capacity": 70240,
+    "eventTime": "12:00"
+  },
+  {
+    "matchNumber": 27,
+    "name": "Group B - Canada vs Qatar",
+    "description": "Group B matchday 2 at the 2026 FIFA World Cup.",
+    "eventDate": "2026-06-18",
+    "location": "BC Place, Vancouver",
+    "capacity": 54500,
+    "eventTime": "15:00"
+  },
+  {
+    "matchNumber": 28,
+    "name": "Group A - Mexico vs South Korea",
+    "description": "Group A matchday 2 at the 2026 FIFA World Cup.",
+    "eventDate": "2026-06-18",
+    "location": "Estadio Guadalajara, Zapopan",
+    "capacity": 48200,
+    "eventTime": "19:00"
+  },
+  {
+    "matchNumber": 29,
+    "name": "Group C - Scotland vs Morocco",
+    "description": "Group C matchday 2 at the 2026 FIFA World Cup.",
+    "eventDate": "2026-06-19",
+    "location": "Boston Stadium, Foxborough",
+    "capacity": 65878,
+    "eventTime": "18:00"
+  },
+  {
+    "matchNumber": 30,
+    "name": "Group D - United States vs Australia",
+    "description": "Group D matchday 2 at the 2026 FIFA World Cup.",
+    "eventDate": "2026-06-19",
+    "location": "Seattle Stadium, Seattle",
+    "capacity": 68740,
+    "eventTime": "12:00"
+  },
+  {
+    "matchNumber": 31,
+    "name": "Group C - Brazil vs Haiti",
+    "description": "Group C matchday 2 at the 2026 FIFA World Cup.",
+    "eventDate": "2026-06-19",
+    "location": "Philadelphia Stadium, Philadelphia",
+    "capacity": 69796,
+    "eventTime": "20:30"
+  },
+  {
+    "matchNumber": 32,
+    "name": "Group D - Turkiye vs Paraguay",
+    "description": "Group D matchday 2 at the 2026 FIFA World Cup.",
+    "eventDate": "2026-06-19",
+    "location": "San Francisco Bay Area Stadium, Santa Clara",
+    "capacity": 68500,
+    "eventTime": "20:00"
+  },
+  {
+    "matchNumber": 33,
+    "name": "Group F - Netherlands vs Sweden",
+    "description": "Group F matchday 2 at the 2026 FIFA World Cup.",
+    "eventDate": "2026-06-20",
+    "location": "Houston Stadium, Houston",
+    "capacity": 72220,
+    "eventTime": "12:00"
+  },
+  {
+    "matchNumber": 34,
+    "name": "Group E - Germany vs Ivory Coast",
+    "description": "Group E matchday 2 at the 2026 FIFA World Cup.",
+    "eventDate": "2026-06-20",
+    "location": "Toronto Stadium, Toronto",
+    "capacity": 45736,
+    "eventTime": "16:00"
+  },
+  {
+    "matchNumber": 35,
+    "name": "Group E - Ecuador vs Curacao",
+    "description": "Group E matchday 2 at the 2026 FIFA World Cup.",
+    "eventDate": "2026-06-20",
+    "location": "Kansas City Stadium, Kansas City",
+    "capacity": 76416,
+    "eventTime": "19:00"
+  },
+  {
+    "matchNumber": 36,
+    "name": "Group F - Tunisia vs Japan",
+    "description": "Group F matchday 2 at the 2026 FIFA World Cup.",
+    "eventDate": "2026-06-20",
+    "location": "Estadio Monterrey, Guadalupe",
+    "capacity": 53460,
+    "eventTime": "22:00"
+  },
+  {
+    "matchNumber": 37,
+    "name": "Group H - Spain vs Saudi Arabia",
+    "description": "Group H matchday 2 at the 2026 FIFA World Cup.",
+    "eventDate": "2026-06-21",
+    "location": "Atlanta Stadium, Atlanta",
+    "capacity": 71000,
+    "eventTime": "12:00"
+  },
+  {
+    "matchNumber": 38,
+    "name": "Group G - Belgium vs Iran",
+    "description": "Group G matchday 2 at the 2026 FIFA World Cup.",
+    "eventDate": "2026-06-21",
+    "location": "Los Angeles Stadium, Los Angeles",
+    "capacity": 70240,
+    "eventTime": "12:00"
+  },
+  {
+    "matchNumber": 39,
+    "name": "Group H - Uruguay vs Cape Verde",
+    "description": "Group H matchday 2 at the 2026 FIFA World Cup.",
+    "eventDate": "2026-06-21",
+    "location": "Miami Stadium, Miami Gardens",
+    "capacity": 64767,
+    "eventTime": "18:00"
+  },
+  {
+    "matchNumber": 40,
+    "name": "Group G - New Zealand vs Egypt",
+    "description": "Group G matchday 2 at the 2026 FIFA World Cup.",
+    "eventDate": "2026-06-21",
+    "location": "BC Place, Vancouver",
+    "capacity": 54500,
+    "eventTime": "18:00"
+  },
+  {
+    "matchNumber": 41,
+    "name": "Group J - Argentina vs Austria",
+    "description": "Group J matchday 2 at the 2026 FIFA World Cup.",
+    "eventDate": "2026-06-22",
+    "location": "Dallas Stadium, Arlington",
+    "capacity": 80000,
+    "eventTime": "12:00"
+  },
+  {
+    "matchNumber": 42,
+    "name": "Group I - France vs Iraq",
+    "description": "Group I matchday 2 at the 2026 FIFA World Cup.",
+    "eventDate": "2026-06-22",
+    "location": "Philadelphia Stadium, Philadelphia",
+    "capacity": 69796,
+    "eventTime": "17:00"
+  },
+  {
+    "matchNumber": 43,
+    "name": "Group I - Norway vs Senegal",
+    "description": "Group I matchday 2 at the 2026 FIFA World Cup.",
+    "eventDate": "2026-06-22",
+    "location": "MetLife Stadium, East Rutherford",
+    "capacity": 82500,
+    "eventTime": "20:00"
+  },
+  {
+    "matchNumber": 44,
+    "name": "Group J - Jordan vs Algeria",
+    "description": "Group J matchday 2 at the 2026 FIFA World Cup.",
+    "eventDate": "2026-06-22",
+    "location": "San Francisco Bay Area Stadium, Santa Clara",
+    "capacity": 68500,
+    "eventTime": "20:00"
+  },
+  {
+    "matchNumber": 45,
+    "name": "Group K - Portugal vs Uzbekistan",
+    "description": "Group K matchday 2 at the 2026 FIFA World Cup.",
+    "eventDate": "2026-06-23",
+    "location": "Houston Stadium, Houston",
+    "capacity": 72220,
+    "eventTime": "12:00"
+  },
+  {
+    "matchNumber": 46,
+    "name": "Group L - England vs Ghana",
+    "description": "Group L matchday 2 at the 2026 FIFA World Cup.",
+    "eventDate": "2026-06-23",
+    "location": "Boston Stadium, Foxborough",
+    "capacity": 65878,
+    "eventTime": "16:00"
+  },
+  {
+    "matchNumber": 47,
+    "name": "Group L - Panama vs Croatia",
+    "description": "Group L matchday 2 at the 2026 FIFA World Cup.",
+    "eventDate": "2026-06-23",
+    "location": "Toronto Stadium, Toronto",
+    "capacity": 45736,
+    "eventTime": "19:00"
+  },
+  {
+    "matchNumber": 48,
+    "name": "Group K - Colombia vs DR Congo",
+    "description": "Group K matchday 2 at the 2026 FIFA World Cup.",
+    "eventDate": "2026-06-23",
+    "location": "Estadio Guadalajara, Zapopan",
+    "capacity": 48200,
+    "eventTime": "20:00"
+  },
+  {
+    "matchNumber": 49,
+    "name": "Group B - Switzerland vs Canada",
+    "description": "Group B matchday 3 at the 2026 FIFA World Cup.",
+    "eventDate": "2026-06-24",
+    "location": "BC Place, Vancouver",
+    "capacity": 54500,
+    "eventTime": "12:00"
+  },
+  {
+    "matchNumber": 50,
+    "name": "Group B - Bosnia and Herzegovina vs Qatar",
+    "description": "Group B matchday 3 at the 2026 FIFA World Cup.",
+    "eventDate": "2026-06-24",
+    "location": "Seattle Stadium, Seattle",
+    "capacity": 68740,
+    "eventTime": "12:00"
+  },
+  {
+    "matchNumber": 51,
+    "name": "Group C - Scotland vs Brazil",
+    "description": "Group C matchday 3 at the 2026 FIFA World Cup.",
+    "eventDate": "2026-06-24",
+    "location": "Miami Stadium, Miami Gardens",
+    "capacity": 64767,
+    "eventTime": "18:00"
+  },
+  {
+    "matchNumber": 52,
+    "name": "Group C - Morocco vs Haiti",
+    "description": "Group C matchday 3 at the 2026 FIFA World Cup.",
+    "eventDate": "2026-06-24",
+    "location": "Atlanta Stadium, Atlanta",
+    "capacity": 71000,
+    "eventTime": "18:00"
+  },
+  {
+    "matchNumber": 53,
+    "name": "Group A - Czechia vs Mexico",
+    "description": "Group A matchday 3 at the 2026 FIFA World Cup.",
+    "eventDate": "2026-06-24",
+    "location": "Mexico City Stadium, Mexico City",
+    "capacity": 87523,
+    "eventTime": "19:00"
+  },
+  {
+    "matchNumber": 54,
+    "name": "Group A - South Africa vs South Korea",
+    "description": "Group A matchday 3 at the 2026 FIFA World Cup.",
+    "eventDate": "2026-06-24",
+    "location": "Estadio Monterrey, Guadalupe",
+    "capacity": 53460,
+    "eventTime": "19:00"
+  },
+  {
+    "matchNumber": 55,
+    "name": "Group E - Ecuador vs Germany",
+    "description": "Group E matchday 3 at the 2026 FIFA World Cup.",
+    "eventDate": "2026-06-25",
+    "location": "MetLife Stadium, East Rutherford",
+    "capacity": 82500,
+    "eventTime": "16:00"
+  },
+  {
+    "matchNumber": 56,
+    "name": "Group E - Curacao vs Ivory Coast",
+    "description": "Group E matchday 3 at the 2026 FIFA World Cup.",
+    "eventDate": "2026-06-25",
+    "location": "Philadelphia Stadium, Philadelphia",
+    "capacity": 69796,
+    "eventTime": "16:00"
+  },
+  {
+    "matchNumber": 57,
+    "name": "Group F - Japan vs Sweden",
+    "description": "Group F matchday 3 at the 2026 FIFA World Cup.",
+    "eventDate": "2026-06-25",
+    "location": "Dallas Stadium, Arlington",
+    "capacity": 80000,
+    "eventTime": "18:00"
+  },
+  {
+    "matchNumber": 58,
+    "name": "Group F - Tunisia vs Netherlands",
+    "description": "Group F matchday 3 at the 2026 FIFA World Cup.",
+    "eventDate": "2026-06-25",
+    "location": "Kansas City Stadium, Kansas City",
+    "capacity": 76416,
+    "eventTime": "18:00"
+  },
+  {
+    "matchNumber": 59,
+    "name": "Group D - Turkiye vs United States",
+    "description": "Group D matchday 3 at the 2026 FIFA World Cup.",
+    "eventDate": "2026-06-25",
+    "location": "Los Angeles Stadium, Los Angeles",
+    "capacity": 70240,
+    "eventTime": "19:00"
+  },
+  {
+    "matchNumber": 60,
+    "name": "Group D - Paraguay vs Australia",
+    "description": "Group D matchday 3 at the 2026 FIFA World Cup.",
+    "eventDate": "2026-06-25",
+    "location": "San Francisco Bay Area Stadium, Santa Clara",
+    "capacity": 68500,
+    "eventTime": "19:00"
+  },
+  {
+    "matchNumber": 61,
+    "name": "Group I - Norway vs France",
+    "description": "Group I matchday 3 at the 2026 FIFA World Cup.",
+    "eventDate": "2026-06-26",
+    "location": "Boston Stadium, Foxborough",
+    "capacity": 65878,
+    "eventTime": "15:00"
+  },
+  {
+    "matchNumber": 62,
+    "name": "Group I - Senegal vs Iraq",
+    "description": "Group I matchday 3 at the 2026 FIFA World Cup.",
+    "eventDate": "2026-06-26",
+    "location": "Toronto Stadium, Toronto",
+    "capacity": 45736,
+    "eventTime": "15:00"
+  },
+  {
+    "matchNumber": 63,
+    "name": "Group H - Cape Verde vs Saudi Arabia",
+    "description": "Group H matchday 3 at the 2026 FIFA World Cup.",
+    "eventDate": "2026-06-26",
+    "location": "Houston Stadium, Houston",
+    "capacity": 72220,
+    "eventTime": "19:00"
+  },
+  {
+    "matchNumber": 64,
+    "name": "Group H - Uruguay vs Spain",
+    "description": "Group H matchday 3 at the 2026 FIFA World Cup.",
+    "eventDate": "2026-06-26",
+    "location": "Estadio Guadalajara, Zapopan",
+    "capacity": 48200,
+    "eventTime": "18:00"
+  },
+  {
+    "matchNumber": 65,
+    "name": "Group G - Egypt vs Iran",
+    "description": "Group G matchday 3 at the 2026 FIFA World Cup.",
+    "eventDate": "2026-06-26",
+    "location": "Seattle Stadium, Seattle",
+    "capacity": 68740,
+    "eventTime": "20:00"
+  },
+  {
+    "matchNumber": 66,
+    "name": "Group G - New Zealand vs Belgium",
+    "description": "Group G matchday 3 at the 2026 FIFA World Cup.",
+    "eventDate": "2026-06-26",
+    "location": "BC Place, Vancouver",
+    "capacity": 54500,
+    "eventTime": "20:00"
+  },
+  {
+    "matchNumber": 67,
+    "name": "Group L - Panama vs England",
+    "description": "Group L matchday 3 at the 2026 FIFA World Cup.",
+    "eventDate": "2026-06-27",
+    "location": "MetLife Stadium, East Rutherford",
+    "capacity": 82500,
+    "eventTime": "17:00"
+  },
+  {
+    "matchNumber": 68,
+    "name": "Group L - Croatia vs Ghana",
+    "description": "Group L matchday 3 at the 2026 FIFA World Cup.",
+    "eventDate": "2026-06-27",
+    "location": "Philadelphia Stadium, Philadelphia",
+    "capacity": 69796,
+    "eventTime": "17:00"
+  },
+  {
+    "matchNumber": 69,
+    "name": "Group K - Colombia vs Portugal",
+    "description": "Group K matchday 3 at the 2026 FIFA World Cup.",
+    "eventDate": "2026-06-27",
+    "location": "Miami Stadium, Miami Gardens",
+    "capacity": 64767,
+    "eventTime": "19:30"
+  },
+  {
+    "matchNumber": 70,
+    "name": "Group K - DR Congo vs Uzbekistan",
+    "description": "Group K matchday 3 at the 2026 FIFA World Cup.",
+    "eventDate": "2026-06-27",
+    "location": "Atlanta Stadium, Atlanta",
+    "capacity": 71000,
+    "eventTime": "19:30"
+  },
+  {
+    "matchNumber": 71,
+    "name": "Group J - Algeria vs Austria",
+    "description": "Group J matchday 3 at the 2026 FIFA World Cup.",
+    "eventDate": "2026-06-27",
+    "location": "Kansas City Stadium, Kansas City",
+    "capacity": 76416,
+    "eventTime": "21:00"
+  },
+  {
+    "matchNumber": 72,
+    "name": "Group J - Jordan vs Argentina",
+    "description": "Group J matchday 3 at the 2026 FIFA World Cup.",
+    "eventDate": "2026-06-27",
+    "location": "Dallas Stadium, Arlington",
+    "capacity": 80000,
+    "eventTime": "21:00"
+  },
+  {
+    "matchNumber": 73,
+    "name": "Round of 32 - Match 1",
+    "description": "First knockout match at SoFi Stadium.",
+    "eventDate": "2026-06-28",
+    "location": "Los Angeles Stadium, Los Angeles",
+    "capacity": 70240,
+    "eventTime": "12:00"
+  },
+  {
+    "matchNumber": 74,
+    "name": "Round of 32 - Match 2",
+    "description": "Round of 32 match at NRG Stadium.",
+    "eventDate": "2026-06-29",
+    "location": "Houston Stadium, Houston",
+    "capacity": 72220,
+    "eventTime": "16:30"
+  },
+  {
+    "matchNumber": 75,
+    "name": "Round of 32 - Match 3",
+    "description": "Round of 32 match at Gillette Stadium.",
+    "eventDate": "2026-06-29",
+    "location": "Boston Stadium, Foxborough",
+    "capacity": 65878,
+    "eventTime": "19:00"
+  },
+  {
+    "matchNumber": 76,
+    "name": "Round of 32 - Match 4",
+    "description": "Round of 32 match at Estadio BBVA.",
+    "eventDate": "2026-06-29",
+    "location": "Estadio Monterrey, Guadalupe",
+    "capacity": 53460,
+    "eventTime": "12:00"
+  },
+  {
+    "matchNumber": 77,
+    "name": "Round of 32 - Match 5",
+    "description": "Round of 32 match at AT&T Stadium.",
+    "eventDate": "2026-06-30",
+    "location": "Dallas Stadium, Arlington",
+    "capacity": 80000,
+    "eventTime": "17:00"
+  },
+  {
+    "matchNumber": 78,
+    "name": "Round of 32 - Match 6",
+    "description": "Round of 32 match in the New York metro area.",
+    "eventDate": "2026-06-30",
+    "location": "MetLife Stadium, East Rutherford",
+    "capacity": 82500,
+    "eventTime": "12:00"
+  },
+  {
+    "matchNumber": 79,
+    "name": "Round of 32 - Match 7",
+    "description": "Round of 32 match at Estadio Azteca.",
+    "eventDate": "2026-06-30",
+    "location": "Mexico City Stadium, Mexico City",
+    "capacity": 87523,
+    "eventTime": "19:00"
+  },
+  {
+    "matchNumber": 80,
+    "name": "Round of 32 - Match 8",
+    "description": "Round of 32 match at Mercedes-Benz Stadium.",
+    "eventDate": "2026-07-01",
+    "location": "Atlanta Stadium, Atlanta",
+    "capacity": 71000,
+    "eventTime": "12:00"
+  },
+  {
+    "matchNumber": 81,
+    "name": "Round of 32 - Match 9",
+    "description": "Round of 32 match at Lumen Field.",
+    "eventDate": "2026-07-01",
+    "location": "Seattle Stadium, Seattle",
+    "capacity": 68740,
+    "eventTime": "17:00"
+  },
+  {
+    "matchNumber": 82,
+    "name": "Round of 32 - Match 10",
+    "description": "Round of 32 match at Levi's Stadium.",
+    "eventDate": "2026-07-01",
+    "location": "San Francisco Bay Area Stadium, Santa Clara",
+    "capacity": 68500,
+    "eventTime": "13:00"
+  },
+  {
+    "matchNumber": 83,
+    "name": "Round of 32 - Match 11",
+    "description": "Round of 32 match at SoFi Stadium.",
+    "eventDate": "2026-07-02",
+    "location": "Los Angeles Stadium, Los Angeles",
+    "capacity": 70240,
+    "eventTime": "19:00"
+  },
+  {
+    "matchNumber": 84,
+    "name": "Round of 32 - Match 12",
+    "description": "Round of 32 match at BMO Field.",
+    "eventDate": "2026-07-02",
+    "location": "Toronto Stadium, Toronto",
+    "capacity": 45736,
+    "eventTime": "12:00"
+  },
+  {
+    "matchNumber": 85,
+    "name": "Round of 32 - Match 13",
+    "description": "Round of 32 match in Vancouver.",
+    "eventDate": "2026-07-02",
+    "location": "BC Place, Vancouver",
+    "capacity": 54500,
+    "eventTime": "20:00"
+  },
+  {
+    "matchNumber": 86,
+    "name": "Round of 32 - Match 14",
+    "description": "Round of 32 match at AT&T Stadium.",
+    "eventDate": "2026-07-03",
+    "location": "Dallas Stadium, Arlington",
+    "capacity": 80000,
+    "eventTime": "18:00"
+  },
+  {
+    "matchNumber": 87,
+    "name": "Round of 32 - Match 15",
+    "description": "Round of 32 match at Hard Rock Stadium.",
+    "eventDate": "2026-07-03",
+    "location": "Miami Stadium, Miami Gardens",
+    "capacity": 64767,
+    "eventTime": "20:30"
+  },
+  {
+    "matchNumber": 88,
+    "name": "Round of 32 - Match 16",
+    "description": "Round of 32 match at Arrowhead Stadium.",
+    "eventDate": "2026-07-03",
+    "location": "Kansas City Stadium, Kansas City",
+    "capacity": 76416,
+    "eventTime": "13:00"
+  },
+  {
+    "matchNumber": 89,
+    "name": "Round of 16 - Match 1",
+    "description": "Round of 16 match at NRG Stadium.",
+    "eventDate": "2026-07-04",
+    "location": "Houston Stadium, Houston",
+    "capacity": 72220,
+    "eventTime": "17:00"
+  },
+  {
+    "matchNumber": 90,
+    "name": "Round of 16 - Match 2",
+    "description": "Round of 16 match at Lincoln Financial Field.",
+    "eventDate": "2026-07-04",
+    "location": "Philadelphia Stadium, Philadelphia",
+    "capacity": 69796,
+    "eventTime": "12:00"
+  },
+  {
+    "matchNumber": 91,
+    "name": "Round of 16 - Match 3",
+    "description": "Round of 16 match in the New York metro area.",
+    "eventDate": "2026-07-05",
+    "location": "MetLife Stadium, East Rutherford",
+    "capacity": 82500,
+    "eventTime": "16:00"
+  },
+  {
+    "matchNumber": 92,
+    "name": "Round of 16 - Match 4",
+    "description": "Round of 16 match at Estadio Azteca.",
+    "eventDate": "2026-07-05",
+    "location": "Mexico City Stadium, Mexico City",
+    "capacity": 87523,
+    "eventTime": "18:00"
+  },
+  {
+    "matchNumber": 93,
+    "name": "Round of 16 - Match 5",
+    "description": "Round of 16 match at AT&T Stadium.",
+    "eventDate": "2026-07-06",
+    "location": "Dallas Stadium, Arlington",
+    "capacity": 80000,
+    "eventTime": "14:00"
+  },
+  {
+    "matchNumber": 94,
+    "name": "Round of 16 - Match 6",
+    "description": "Round of 16 match at Lumen Field.",
+    "eventDate": "2026-07-06",
+    "location": "Seattle Stadium, Seattle",
+    "capacity": 68740,
+    "eventTime": "17:00"
+  },
+  {
+    "matchNumber": 95,
+    "name": "Round of 16 - Match 7",
+    "description": "Round of 16 match at Mercedes-Benz Stadium.",
+    "eventDate": "2026-07-07",
+    "location": "Atlanta Stadium, Atlanta",
+    "capacity": 71000,
+    "eventTime": "12:00"
+  },
+  {
+    "matchNumber": 96,
+    "name": "Round of 16 - Match 8",
+    "description": "Round of 16 match in Vancouver.",
+    "eventDate": "2026-07-07",
+    "location": "BC Place, Vancouver",
+    "capacity": 54500,
+    "eventTime": "13:00"
+  },
+  {
+    "matchNumber": 97,
+    "name": "Quarter-Final - Match 1",
+    "description": "First quarter-final at Gillette Stadium.",
+    "eventDate": "2026-07-09",
+    "location": "Boston Stadium, Foxborough",
+    "capacity": 65878,
+    "eventTime": "16:00"
+  },
+  {
+    "matchNumber": 98,
+    "name": "Quarter-Final - Match 2",
+    "description": "Quarter-final at SoFi Stadium.",
+    "eventDate": "2026-07-10",
+    "location": "Los Angeles Stadium, Los Angeles",
+    "capacity": 70240,
+    "eventTime": "12:00"
+  },
+  {
+    "matchNumber": 99,
+    "name": "Quarter-Final - Match 3",
+    "description": "Quarter-final at Hard Rock Stadium.",
+    "eventDate": "2026-07-11",
+    "location": "Miami Stadium, Miami Gardens",
+    "capacity": 64767,
+    "eventTime": "17:00"
+  },
+  {
+    "matchNumber": 100,
+    "name": "Quarter-Final - Match 4",
+    "description": "Quarter-final at Arrowhead Stadium.",
+    "eventDate": "2026-07-11",
+    "location": "Kansas City Stadium, Kansas City",
+    "capacity": 76416,
+    "eventTime": "20:00"
+  },
+  {
+    "matchNumber": 101,
+    "name": "Semi-Final - Match 1",
+    "description": "First semi-final at AT&T Stadium.",
+    "eventDate": "2026-07-14",
+    "location": "Dallas Stadium, Arlington",
+    "capacity": 80000,
+    "eventTime": "14:00"
+  },
+  {
+    "matchNumber": 102,
+    "name": "Semi-Final - Match 2",
+    "description": "Second semi-final at Mercedes-Benz Stadium.",
+    "eventDate": "2026-07-15",
+    "location": "Atlanta Stadium, Atlanta",
+    "capacity": 71000,
+    "eventTime": "15:00"
+  },
+  {
+    "matchNumber": 103,
+    "name": "Third Place - FIFA World Cup 2026",
+    "description": "Bronze medal match at Hard Rock Stadium.",
+    "eventDate": "2026-07-18",
+    "location": "Miami Stadium, Miami Gardens",
+    "capacity": 64767,
+    "eventTime": "17:00"
+  },
+  {
+    "matchNumber": 104,
+    "name": "Final - FIFA World Cup 2026",
+    "description": "FIFA World Cup 2026 championship decider.",
+    "eventDate": "2026-07-19",
+    "location": "MetLife Stadium, East Rutherford",
+    "capacity": 82500,
+    "eventTime": "15:00"
+  }
+]

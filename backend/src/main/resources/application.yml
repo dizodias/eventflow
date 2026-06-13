@@ -1,0 +1,15 @@
+spring:
+  application:
+    name: event-management
+  profiles:
+    active: dev
+
+server:
+  port: ${SERVER_PORT:8080}
+
+app:
+  jwt:
+    secret: ${JWT_SECRET:change-this-secret-key-to-at-least-256-bits-long-for-hs256-algorithm}
+    expiration-ms: 86400000
+  cors:
+    allowed-origins: ${CORS_ORIGINS:http://localhost:5173}

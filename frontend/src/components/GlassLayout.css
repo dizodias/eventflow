@@ -1,0 +1,142 @@
+.glass-layout {
+  position: relative;
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+.glass-layout__blob {
+  position: fixed;
+  border-radius: 50%;
+  filter: blur(80px);
+  opacity: var(--blob-opacity);
+  pointer-events: none;
+  animation: blob-float 6s ease-in-out infinite;
+}
+
+.glass-layout__blob--one {
+  width: 420px;
+  height: 420px;
+  background: #6366f1;
+  top: -120px;
+  left: -80px;
+}
+
+.glass-layout__blob--two {
+  width: 380px;
+  height: 380px;
+  background: #ec4899;
+  top: 40%;
+  right: -100px;
+  animation-delay: -2s;
+}
+
+.glass-layout__blob--three {
+  width: 320px;
+  height: 320px;
+  background: #06b6d4;
+  bottom: -80px;
+  left: 30%;
+  animation-delay: -4s;
+}
+
+.glass-nav {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+  padding: 0.875rem 1.5rem;
+  margin: 1rem;
+  border-radius: var(--radius-lg);
+}
+
+.glass-nav__brand {
+  font-size: 1.125rem;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  white-space: nowrap;
+}
+
+.glass-nav__links {
+  display: flex;
+  gap: 0.25rem;
+  flex: 1;
+}
+
+.glass-nav__link {
+  padding: 0.5rem 0.875rem;
+  border-radius: var(--radius-sm);
+  font-size: 0.875rem;
+  color: var(--color-text-secondary);
+  transition: all var(--transition-fast);
+}
+
+.glass-nav__link:hover {
+  color: var(--color-text-primary);
+  background: var(--glass-nav-hover);
+}
+
+.glass-nav__user {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.glass-nav__display-name {
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: var(--color-text-primary);
+  white-space: nowrap;
+  max-width: 10rem;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  transition: color var(--transition-fast);
+}
+
+.glass-nav__display-name:hover {
+  color: var(--color-accent);
+}
+
+.glass-nav__login {
+  font-size: 0.8125rem;
+  color: var(--color-text-secondary);
+  transition: color var(--transition-fast);
+}
+
+.glass-nav__login:hover {
+  color: var(--color-text-primary);
+}
+
+.glass-layout__content {
+  position: relative;
+  z-index: 1;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 1.5rem 2rem;
+}
+
+@media (max-width: 768px) {
+  .glass-nav {
+    flex-wrap: wrap;
+    gap: 0.75rem;
+  }
+
+  .glass-nav__links {
+    order: 3;
+    width: 100%;
+    overflow-x: auto;
+  }
+
+  .glass-nav__user {
+    margin-left: auto;
+  }
+
+  .glass-nav__display-name {
+    display: none;
+  }
+
+  .glass-nav__login {
+    display: none;
+  }
+}

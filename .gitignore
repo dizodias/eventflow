@@ -1,0 +1,46 @@
+# Backend
+backend/target/
+backend/.mvn/wrapper/maven-wrapper.jar
+backend/mvnw.zip
+backend/mvnw-temp/
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Env
+.env
+.env.local
+
+# Env files (keep .env.example committed)
+.env.*
+!.env.example
+
+# Node debug logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Frontend caches
+.vite/
+.cache/
+.eslintcache
+
+# IDE / editor
+.classpath
+.project
+.settings/
+
+# Logs / JVM crash
+*.log
+hs_err_pid*.log
