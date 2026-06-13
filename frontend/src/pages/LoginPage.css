@@ -1,22 +1,22 @@
 .login-page {
-  position: relative;
-  display: flex;
-  align-items: center;
-  justify-content: center;
+  display: grid;
+  grid-template-rows: auto 1fr;
   min-height: calc(100vh - 2rem);
-  padding: 2rem 0;
+  padding: 1.5rem 0 2rem;
 }
 
 .login-page__prefs {
-  position: absolute;
-  top: 0;
-  right: 0;
+  display: flex;
+  justify-content: flex-end;
+  align-self: start;
 }
 
 .login-page__card {
   width: 100%;
   max-width: 420px;
   padding: 2rem;
+  align-self: center;
+  justify-self: center;
 }
 
 .login-page__form {

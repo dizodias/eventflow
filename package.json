@@ -1,0 +1,13 @@
+{
+  "name": "event-management-system",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node scripts/print-banner.js && concurrently -n backend,frontend -c blue,magenta \"npm run dev:backend\" \"npm run dev:frontend\"",
+    "dev:backend": "node scripts/run-backend.mjs",
+    "dev:frontend": "npm --prefix frontend run dev"
+  },
+  "devDependencies": {
+    "concurrently": "^9.2.0"
+  }
+}

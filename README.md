@@ -23,27 +23,62 @@ Preferences are stored in `localStorage` and can be toggled from the navbar or l
 
 ## Quick Start
 
-### Backend
+### First-time setup
+
+Install dependencies for the frontend and for the root dev runner:
+
+```bash
+cd frontend
+npm install
+cd ..
+npm install
+```
+
+On Windows (PowerShell):
+
+```powershell
+cd frontend
+npm install
+cd ..
+npm install
+```
+
+### Run both services (recommended)
+
+From the project root:
+
+```bash
+npm run dev
+```
+
+This command:
+
+1. Prints the ASCII startup banner
+2. Starts the **backend** at `http://localhost:8080`
+3. Starts the **frontend** at `http://localhost:5173` (Vite proxies `/api` to the backend)
+
+Logs are prefixed with `[backend]` and `[frontend]`. Press `Ctrl+C` to stop both.
+
+### Run services separately
+
+**Backend only**
 
 ```bash
 cd backend
 ./mvnw spring-boot:run
 ```
 
-On Windows:
+Windows:
 
-```bash
+```powershell
 cd backend
 .\mvnw.cmd spring-boot:run
 ```
 
-API runs at `http://localhost:8080`
-
-### Frontend
+**Frontend only**
 
 ```bash
 cd frontend
-npm install
 npm run dev
 ```
 
@@ -100,4 +135,6 @@ CORS_ORIGINS=http://localhost:5173
 ```
 backend/     Spring Boot REST API
 frontend/    React SPA with glassmorphism UI
+scripts/     Dev runner (banner + backend launcher)
+package.json Root npm scripts (`npm run dev`)
 ```
