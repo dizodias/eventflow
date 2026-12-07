@@ -1,6 +1,24 @@
-# Event Management System
+# EventFlow
 
-Full-stack event management platform built with Spring Boot and React.
+[![CI](https://github.com/dizodias/eventflow/actions/workflows/ci.yml/badge.svg)](https://github.com/dizodias/eventflow/actions/workflows/ci.yml)
+![Java](https://img.shields.io/badge/Java-21-ED8B00?logo=openjdk)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-3-6DB33F?logo=springboot)
+![React](https://img.shields.io/badge/React-19-61DAFB?logo=react)
+
+[🇧🇷 Leia em português](README.pt-BR.md)
+
+Full-stack event management platform: admins create events and participants, users sign up for events, and the API enforces the business rules (capacity, duplicates, events that already ended). Seeded with the FIFA World Cup 2026 match schedule.
+
+## Business rules
+
+Registration goes through [`RegistrationService`](backend/src/main/java/com/eventmanagement/service/RegistrationService.java), which rejects:
+
+- events or participants that do not exist (`404`)
+- events that already started or ended
+- a participant registering twice for the same event (also guarded by a unique constraint in the database)
+- registrations once the event is at capacity
+
+Each rule is covered by unit tests with JUnit 5 + Mockito.
 
 ## Stack
 
@@ -19,7 +37,7 @@ Preferences are stored in `localStorage` and can be toggled from the navbar or l
 ## Prerequisites
 
 - Java 21+
-- Node.js 18+
+- Node.js 20+
 
 ## Quick Start
 
@@ -138,3 +156,13 @@ frontend/    React SPA with glassmorphism UI
 scripts/     Dev runner (banner + backend launcher)
 package.json Root npm scripts (`npm run dev`)
 ```
+
+## Tests and CI
+
+```bash
+cd backend && ./mvnw test        # JUnit 5 + Mockito
+cd frontend && npm run lint && npm run build
+```
+
+GitHub Actions runs the backend tests and the frontend lint and build on every push.
+

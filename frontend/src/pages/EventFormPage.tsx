@@ -13,7 +13,7 @@ import { GlassInput } from '../components/GlassInput';
 import { GlassTextarea } from '../components/GlassTextarea';
 import { GlassButton } from '../components/GlassButton';
 import { PageHeader } from '../components/PageHeader';
-import { useToast } from '../components/ToastProvider';
+import { useToast } from '../components/toastContext';
 import './FormPage.css';
 
 import { normalizeEventTime } from '../utils/eventSchedule';

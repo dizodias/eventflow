@@ -13,7 +13,7 @@ import { GlassInput } from '../components/GlassInput';
 import { GlassButton } from '../components/GlassButton';
 import { PageHeader } from '../components/PageHeader';
 import { LoadingSkeleton } from '../components/LoadingSkeleton';
-import { useToast } from '../components/ToastProvider';
+import { useToast } from '../components/toastContext';
 import { useAuthStore } from '../store/authStore';
 import './FormPage.css';
 import './ProfilePage.css';

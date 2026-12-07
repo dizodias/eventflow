@@ -16,7 +16,7 @@ import { GlassSelect } from '../components/GlassSelect';
 import { GlassButton } from '../components/GlassButton';
 import { PageHeader } from '../components/PageHeader';
 import { LoadingSkeleton } from '../components/LoadingSkeleton';
-import { useToast } from '../components/ToastProvider';
+import { useToast } from '../components/toastContext';
 import './FormPage.css';
 import './RegistrationPage.css';
 

@@ -18,5 +18,10 @@ export default defineConfig([
     languageOptions: {
       globals: globals.browser,
     },
+    rules: {
+      // Data loading still kicks off from effects here. Kept as a warning until
+      // fetching moves to a data layer (e.g. TanStack Query).
+      'react-hooks/set-state-in-effect': 'warn',
+    },
   },
 ])

@@ -11,7 +11,7 @@ import { GlassModal } from '../components/GlassModal';
 import { PageHeader } from '../components/PageHeader';
 import { LoadingSkeleton, EmptyState } from '../components/LoadingSkeleton';
 import { RoleGate } from '../components/RoleGate';
-import { useToast } from '../components/ToastProvider';
+import { useToast } from '../components/toastContext';
 import { formatEventDateTime } from '../utils/formatEventDateTime';
 import './DetailPage.css';
 
